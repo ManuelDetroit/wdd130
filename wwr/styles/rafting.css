@@ -75,7 +75,8 @@ header nav a {
 }
 
 header nav a:hover {
-    color: var(--secondary-color);
+    color: var(--primary-color);
+    text-decoration: underline;
 }
 
 h1, h2 {
@@ -378,5 +379,5 @@ fieldset.form-row legend {
     .employee-container {
         flex-direction: column;
     }
-    
+
 }
